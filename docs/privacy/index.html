@@ -29,7 +29,7 @@
           <p>
             <strong>Your photos and 3D files are processed in the browser.</strong> Lumaform does not
             upload them for conversion or keep a server-side project library. If you save preferences or
-            download a model, those copies can outlast the tab.
+            download a project or model, those copies can outlast the tab.
           </p>
         </div>
         <p>
@@ -56,10 +56,10 @@
             opened them.
           </dd>
           <dd>
-            <strong>How long</strong> — The studio keeps the active project for the page session.
-            Replacing a file or removing a part releases the old project reference. Closing or reloading
-            the studio ends the session. Changing tabs within the studio or using Reset keeps the files
-            open. Browser recovery, device caches and backups can retain copies.
+            <strong>How long</strong> — The studio keeps the active project and its undo history for the
+            page session. Replacing a file or removing a part releases the old project reference. Closing
+            or reloading the studio ends the session. Changing tabs within the studio or using Reset
+            keeps the files open. Browser recovery, device caches and backups can retain copies.
           </dd>
           <dt>Saved defaults and named lighting themes</dt>
           <dd>
@@ -72,6 +72,20 @@
             <strong>How long</strong> — No automatic expiry. They remain until replaced, removed or
             cleared by you or your browser. Different browsers, profiles, hostnames and ports can have
             separate copies.
+          </dd>
+          <dt>Downloaded Lumaform projects (.luma)</dt>
+          <dd>
+            <strong>Where</strong> — When you choose Save project, the browser downloads an
+            <strong>unencrypted copy of the full photo, including areas outside the crop</strong>, and
+            design, lighting, printer and bed settings. The project stores the decoded image as a PNG.
+            The suggested project name may include the original file name. Imported reference parts,
+            assembly placement and undo history are excluded. Anyone with the file can recover the image.
+          </dd>
+          <dd>
+            <strong>How long</strong> — No automatic expiry. Each download stays in your chosen folder
+            until you remove it. Synced copies, backups and files you share can persist separately.
+            Closing the tab, resetting the studio or clearing browser storage leaves those files in
+            place.
           </dd>
           <dt>STL downloads and printed designs</dt>
           <dd>
@@ -107,6 +121,7 @@
               >GitHub privacy statement</a
             >
           </dd>
+          <!-- cloudflare-notice -->
           <dt>Email, privacy requests and safety reports</dt>
           <dd>
             <strong>Where</strong> — If you contact Neal, your address, name if provided, message and any
@@ -160,9 +175,9 @@
             Clearing the public information site will not clear a separate studio.
           </li>
           <li>
-            <strong>Remove your files separately.</strong> Check Downloads, device trash, synced folders,
-            slicers, printer storage and backups. On a shared computer, clear download history and sign
-            out of the browser or device.
+            <strong>Remove your files separately.</strong> Delete .luma and STL copies from Downloads,
+            device trash, synced folders, slicers, printer storage and backups. On a shared computer,
+            clear download history and sign out of the browser or device.
           </li>
         </ol>
         <h2>Who receives information</h2>
@@ -217,7 +232,7 @@
     <footer>
       Neal Wiechman · Kentucky, United States ·
       <a href="mailto:nealwiechman@gmail.com">nealwiechman@gmail.com</a><br />Updated
-      <time datetime="2026-12-24">December 24, 2026</time> · Version 2.0
+      <time datetime="2026-12-24">December 24, 2026</time> · Version 2.1
     </footer>
   </body>
 </html>
